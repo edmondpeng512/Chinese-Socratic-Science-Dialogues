@@ -1,0 +1,8 @@
+{
+  "endpoint": "",
+  "api_key_env": "MODEL_API_KEY",
+  "model": "",
+  "schema_mode": "json_schema",
+  "parameters": {},
+  "timeout_seconds": 600
+}

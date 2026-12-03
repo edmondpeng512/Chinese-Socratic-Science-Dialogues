@@ -1,0 +1,7 @@
+{
+  "data_files": {
+    "dialogues_zh.jsonl": "0624da8e144f73cfa2e166f51fa8627f18f058b5878c33a4c6d6959e40a62893",
+    "dialogue_metadata.csv": "2c92896d05d04b91f27f036196ad6b092ee5af090f1c07b6ae94afb43bb2f952",
+    "quality_scores.csv": "10c5e0108ecf9c8806d50710d356b836b3764a0adda656624835e3791c5e7632"
+  }
+}

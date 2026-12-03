@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chinese Socratic science dialogue record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "personality",
+    "dialogue"
+  ],
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "personality": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "O",
+        "C",
+        "E",
+        "A",
+        "N"
+      ],
+      "properties": {
+        "O": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "C": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "E": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "A": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "N": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ]
+        }
+      }
+    },
+    "dialogue": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "student",
+          "evaluation",
+          "state",
+          "action",
+          "teacher"
+        ],
+        "properties": {
+          "student": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evaluation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "a1",
+              "b2",
+              "b3",
+              "b4",
+              "b5",
+              "b6",
+              "b7",
+              "c8",
+              "c9",
+              "c10",
+              "c11",
+              "c12",
+              "c13",
+              "c14",
+              "c15",
+              "c16",
+              "c17",
+              "c18",
+              "c19",
+              "c20",
+              "c21",
+              "c22",
+              "c23",
+              "c24",
+              "c25",
+              "c26",
+              "c27",
+              "c28",
+              "c29",
+              "d30",
+              "d31",
+              "d32",
+              "d33",
+              "e34"
+            ]
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "teacher": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "consultant": {
+    "model": "",
+    "temperature": 0.1,
+    "base_url": "",
+    "api_key_env": "GENERATION_CONSULTANT_API_KEY"
+  },
+  "teacher": {
+    "model": "",
+    "temperature": 0.4,
+    "base_url": "",
+    "api_key_env": "GENERATION_TEACHER_API_KEY"
+  },
+  "student": {
+    "model": "",
+    "temperature": 0.8,
+    "base_url": "",
+    "api_key_env": "GENERATION_STUDENT_API_KEY"
+  },
+  "max_teaching_rounds": 12
+}
